@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application structure
+- Keep the migrated profile at the index route using the existing TanStack bootstrap; the source contains a single public page.
+- Preserve external checkout and social destinations separately from display identity; renaming a profile must not invent provider URLs.
+- Store migrated image bytes through Lovable Assets and import their pointer files; this keeps the images available without repository binaries.
+- Define archive-matched visuals in the global semantic token system and use the profile Button variant for its controls; this preserves the source appearance consistently.

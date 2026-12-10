@@ -1,22 +1,18 @@
-/*
- * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
- * - Keep every @import in this top block, above @theme and the rest of the file. Install an
- *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
- *   build resolves @import from the filesystem. Load those with a <link> in the head() of
- *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
- */
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+
+@import "@fontsource/figtree/400.css";
+@import "@fontsource/figtree/500.css";
+@import "@fontsource/figtree/600.css";
+@import "@fontsource/figtree/700.css";
+@import "@fontsource/figtree/800.css";
+@import "@fontsource/figtree/900.css";
 
 @custom-variant dark (&:is(.dark *));
 
 /*
  * Design system definition.
- *
- * The design lives in this file: oklch color tokens on the shadcn variables
- * (--background, --foreground, --primary, --secondary, --muted, --accent, ...) plus
- * new tokens as needed, font tokens, and custom styles and animations.
  *
  * The @theme inline block maps CSS custom properties to Tailwind utility
  * classes (e.g. --color-primary -> bg-primary, text-primary).
@@ -30,6 +26,15 @@
  */
 
 @theme inline {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --color-checkout: var(--checkout);
+  --color-overlay: var(--overlay);
+  --color-stat: var(--stat);
+  --color-success: var(--success);
+  --color-plan-start: var(--plan-start);
+  --color-plan-end: var(--plan-end);
+  --shadow-profile: 0 4px 20px oklch(0.208 0.042 266 / 6%);
+  --shadow-live: 0 4px 12px oklch(0.703 0.197 44.5 / 45%);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -73,20 +78,35 @@
 }
 
 :root {
+  --checkout: oklch(0.218 0 0);
+  --overlay: oklch(0 0 0 / 70%);
+  --stat: oklch(0 0 0 / 45%);
+  --success: oklch(0.765 0.177 163);
+  --plan-start: oklch(0.904 0.067 59);
+  --plan-end: oklch(0.757 0.171 51);
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --background: oklch(0.972 0.003 247);
+  --pv-orange: oklch(0.703 0.197 44.5);
+  --pv-orange-soft: oklch(0.966 0.021 58);
+  --pv-orange-soft-2: oklch(0.936 0.041 57);
+  --pv-ink: oklch(0.208 0.042 266);
+  --pv-ink-soft: oklch(0.446 0.043 257);
+  --pv-line: oklch(0.928 0.006 265);
+  --pv-verified: var(--pv-orange);
+  --pv-gradient: linear-gradient(135deg, oklch(0.757 0.171 51) 0%, oklch(0.68 0.209 39) 100%);
+  --pv-shadow: 0 10px 30px -12px oklch(0.703 0.197 44.5 / 35%);
+  --foreground: var(--pv-ink);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.129 0.042 264.695);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
+  --primary: var(--pv-orange);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: var(--pv-orange-soft);
   --secondary-foreground: oklch(0.208 0.042 265.755);
   --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
+  --muted-foreground: var(--pv-ink-soft);
+  --accent: var(--pv-orange-soft-2);
   --accent-foreground: oklch(0.208 0.042 265.755);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
@@ -109,7 +129,6 @@
 }
 
 .dark {
-  color-scheme: dark;
   --background: oklch(0.129 0.042 264.695);
   --foreground: oklch(0.984 0.003 247.858);
   --card: oklch(0.208 0.042 265.755);
@@ -149,8 +168,26 @@
     border-color: var(--color-border);
   }
 
-  body {
-    background-color: var(--color-background);
-    color: var(--color-foreground);
+  html, body {
+    font-family: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    background-color: var(--background);
+    color: var(--pv-ink);
   }
+}
+
+.brand-fill, .avatar-ring { background: var(--pv-gradient); }
+.best-plan { border-color: var(--primary); background: linear-gradient(135deg, var(--secondary), var(--accent)); box-shadow: var(--pv-shadow); }
+.locked-tile { background: linear-gradient(135deg, var(--plan-start), var(--plan-end)); }
+.tile-1 { background: linear-gradient(135deg, oklch(0.927 0.05 65), oklch(0.769 0.188 70)); }
+.tile-2 { background: linear-gradient(135deg, var(--accent), var(--primary)); }
+.tile-3 { background: linear-gradient(135deg, var(--plan-start), oklch(0.75 0.183 56)); }
+.tile-4 { background: linear-gradient(135deg, oklch(0.931 0.047 69), oklch(0.666 0.179 48)); }
+.tile-5 { background: linear-gradient(135deg, oklch(0.896 0.062 52), oklch(0.731 0.185 45)); }
+.checkout-dialog { max-height: calc(100dvh - 24px); overflow-y: auto; }
+@media (max-width: 480px) {
+  .plan-prices { flex-wrap: wrap; justify-content: flex-end; gap: 4px; max-width: 49%; }
+  .best-plan > span:first-child { max-width: 46%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }

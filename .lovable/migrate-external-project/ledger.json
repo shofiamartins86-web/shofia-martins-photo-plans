@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "Source archive",
+    "outcome": "Recreate original profile and rename to Shofia Martins",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "schema",
+    "source": "No database call sites",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "records",
+    "source": "Static profile values",
+    "outcome": "Preserve bundled values",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "auth identities",
+    "source": "No authentication in source",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "authorization",
+    "source": "No private data API; locked tiles are presentation",
+    "outcome": "Preserve source boundaries",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "Bundled cover and profile",
+    "outcome": "Upload through asset service",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "external providers",
+    "source": "Paylume checkout and Instagram links",
+    "outcome": "All preserved checkout and social links respond HTTP 200; correct per-plan checkout links verified in UI",
+    "status": "pending",
+    "next_action": "Owner verifies the checkout recipient and completes a real purchase if desired; no payment performed"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "No API endpoints",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "callbacks",
+    "source": "None detected",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "webhooks",
+    "source": "None detected",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "schedules",
+    "source": "None detected",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "secrets",
+    "source": "No required secrets",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "cutover",
+    "source": "Not published",
+    "outcome": "Preview only",
+    "status": "pending",
+    "next_action": "User publishes when ready"
+  },
+  {
+    "capability": "verification",
+    "source": "Original interactions",
+    "outcome": "Test plans, languages, tabs and images",
+    "status": "verified",
+    "next_action": ""
+  }
+]
