@@ -44,7 +44,7 @@
   {
     "capability": "external providers",
     "source": "Paylume checkout and Instagram links",
-    "outcome": "All preserved checkout and social links respond HTTP 200; correct per-plan checkout links verified in UI",
+    "outcome": "Paylume checkout links respond HTTP 200; Instagram now points to shofiaa.martins (owner-provided link)",
     "status": "pending",
     "next_action": "Owner verifies the checkout recipient and completes a real purchase if desired; no payment performed"
   },
