@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { createContext, useContext, useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
-import avatarAsset from "@/assets/shofia-profile.asset.json";
-import coverAsset from "@/assets/shofia-cover.asset.json";
+import avatarAsset from "@/assets/shofia-profile-v2.jpg.asset.json";
+import coverAsset from "@/assets/shofia-cover-v2.png.asset.json";
 const popupAvatarAsset = { url: avatarAsset.url };
 
 const coverImg = coverAsset.url;
@@ -55,7 +55,7 @@ const dicts: Record<Lang, Dict> = {
     live: "Ao vivo",
     bio:
       "Oi, amores! Estou super animada por começar essa jornada incrível com vocês no meu Privacy! Conteúdos exclusivos, vídeos que já gravei com algumas amigas, ex-namorados e até minha rotina durante o banho. Te espero aqui!",
-    location: "São Paulo, São Paulo",
+    location: "Copacabana, Rio de Janeiro",
     subscriptions: "Assinaturas",
     oneMonth: "1 mês de acesso",
     threeMonths: "3 meses de acesso",
@@ -89,7 +89,7 @@ const dicts: Record<Lang, Dict> = {
     live: "Live",
     bio:
       "Hi, loves! I'm super excited to start this incredible journey with you on my Privacy! Exclusive content, videos I've recorded with some friends, ex-boyfriends and even my shower routine. I'll be waiting for you here!",
-    location: "São Paulo, Brazil",
+    location: "Copacabana, Rio de Janeiro, Brazil",
     subscriptions: "Subscriptions",
     oneMonth: "1 month access",
     threeMonths: "3 months access",
@@ -123,7 +123,7 @@ const dicts: Record<Lang, Dict> = {
     live: "En vivo",
     bio:
       "¡Hola, amores! ¡Estoy súper emocionada de empezar esta increíble aventura con ustedes en mi Privacy! Contenido exclusivo, videos que grabé con algunas amigas, ex-novios e incluso mi rutina en la ducha. ¡Los espero aquí!",
-    location: "São Paulo, Brasil",
+    location: "Copacabana, Rio de Janeiro, Brasil",
     subscriptions: "Suscripciones",
     oneMonth: "1 mes de acceso",
     threeMonths: "3 meses de acceso",
@@ -306,7 +306,7 @@ function ProfileCard() {
 
         <div className="mt-4 flex items-center gap-2">
           <a
-            href="https://www.instagram.com/geeovannaxy_?igsh=NHRkbHh4dGhqZTRq&utm_source=qr"
+            href="https://www.instagram.com/shofiaa.martins?lqvp=NGdjZzY3c3NxMnJh"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
