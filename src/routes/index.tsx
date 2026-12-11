@@ -3,9 +3,10 @@ import { createContext, useContext, useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import avatarAsset from "@/assets/shofia-profile-v2.jpg.asset.json";
 import coverAsset from "@/assets/shofia-cover-v2.png.asset.json";
-const popupAvatarAsset = { url: avatarAsset.url };
 
-const coverImg = coverAsset.url;
+const assetOrigin = "https://shofia-martins-photo-plans.lovable.app";
+const avatarImg = new URL(avatarAsset.url, assetOrigin).href;
+const coverImg = new URL(coverAsset.url, assetOrigin).href;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -269,7 +270,7 @@ function ProfileCard() {
         <div className="relative -mt-12 inline-block">
           <div className="avatar-ring rounded-full p-[3px]" >
             <img
-              src={avatarAsset.url}
+              src={avatarImg}
               alt="Shofia Martins"
               className="h-24 w-24 rounded-full border-4 border-card object-cover"
             />
@@ -457,7 +458,7 @@ function PlanModal({ initial, plans, onClose }: { initial: Plan; plans: Plan[]; 
         <div className="px-5 pb-5">
           <div className="relative z-10 -mt-8 flex items-center gap-3">
             <img
-              src={popupAvatarAsset.url}
+              src={avatarImg}
               alt=""
               className="h-14 w-14 rounded-full border-2 border-checkout object-cover"
             />
@@ -576,7 +577,7 @@ function PreviewGrid() {
     <div className="mt-4 overflow-hidden rounded-3xl bg-card p-4 shadow-profile">
       <div className="mb-4 flex items-center gap-3">
         <img
-          src={avatarAsset.url}
+          src={avatarImg}
           alt=""
           className="h-10 w-10 rounded-full object-cover"
         />
