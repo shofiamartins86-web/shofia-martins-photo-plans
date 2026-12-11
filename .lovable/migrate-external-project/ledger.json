@@ -44,7 +44,7 @@
   {
     "capability": "external providers",
     "source": "Paylume checkout and Instagram links",
-    "outcome": "Paylume checkout links respond HTTP 200; Instagram now points to shofiaa.martins (owner-provided link)",
+    "outcome": "Checkout links now owner-provided pay.sharkautomacoes.com URLs (1 mês 7d9b3f3f, 3 meses bb91e909, vitalício a76d1264); each opens from its own plan card",
     "status": "pending",
     "next_action": "Owner verifies the checkout recipient and completes a real purchase if desired; no payment performed"
   },

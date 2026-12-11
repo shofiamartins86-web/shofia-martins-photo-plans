@@ -248,9 +248,9 @@ function ProfileCard() {
   } as const;
   const pp = priceTable[lang];
   const plans: Plan[] = [
-    { key: "1m", title: t.oneMonth, price: pp.p1, href: "https://paylume.fans/c/privacy-geo" },
-    { key: "3m", title: t.threeMonths, price: pp.p3, originalPrice: pp.p3o, discountBadge: "50% OFF", href: "https://paylume.fans/c/privacy-geo-0edd" },
-    { key: "life", title: t.lifetime, price: pp.pl, originalPrice: pp.plo, discountBadge: "70% OFF", best: true, href: "https://paylume.fans/c/privacy-geo-39b7" },
+    { key: "1m", title: t.oneMonth, price: pp.p1, href: "https://pay.sharkautomacoes.com/7d9b3f3f" },
+    { key: "3m", title: t.threeMonths, price: pp.p3, originalPrice: pp.p3o, discountBadge: "50% OFF", href: "https://pay.sharkautomacoes.com/bb91e909" },
+    { key: "life", title: t.lifetime, price: pp.pl, originalPrice: pp.plo, discountBadge: "70% OFF", best: true, href: "https://pay.sharkautomacoes.com/a76d1264" },
   ];
   const [openPlan, setOpenPlan] = useState<Plan | null>(null);
   return (
