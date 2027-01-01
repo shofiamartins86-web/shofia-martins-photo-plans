@@ -1,7 +1,5 @@
 # Shofia Martins Photo Plans
 
-reconstrua esse site e troque o nome para Shofia Martins
-
 This project was built with [Lovable](https://lovable.dev).
 
 **Live app**: https://shofia-martins-photo-plans.lovable.app
